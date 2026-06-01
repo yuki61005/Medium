@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Medium Clone",
+    "slug": "medium-clone",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "mediumclone",
+    "ios": {
+      "bundleIdentifier": "com.anonymous.mediumclone",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.anonymous.mediumclone"
+    }
+  }
+}
